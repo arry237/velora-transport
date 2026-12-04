@@ -1,67 +1,114 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Velora Transport | Animal Transportation</title>
+<title>Velora Transport | Pet Transportation</title>
+<meta name="description" content="Velora Transport provides coordinated pet transportation for dogs, puppies and horses.">
 <style>
-* {box-sizing:border-box}
-body {margin:0;font-family:Arial,sans-serif;color:#222;background:#fff}
-header {background:#10243a;color:white;padding:22px;text-align:center}
-nav {background:#173c5c;padding:15px;text-align:center}
-nav a {color:white;text-decoration:none;margin:10px;font-weight:bold}
-.hero {background:#eaf2f8;padding:75px 20px;text-align:center}
-.hero h1 {font-size:38px;color:#173c5c}
-.hero p {font-size:18px;line-height:1.6}
-.btn {display:inline-block;background:#218653;color:white;padding:14px 25px;text-decoration:none;border-radius:6px;margin-top:15px}
-section {padding:45px 20px;text-align:center}
-.services {background:#f4f7fa}
-.card {padding:22px;margin:15px auto;max-width:500px;border:1px solid #ddd;border-radius:10px}
-footer {background:#10243a;color:white;text-align:center;padding:25px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#24372d;background:#faf9f5}
+header{background:#17372b;color:#fff;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px;font-weight:bold;letter-spacing:2px;color:#d8b66b}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#e2c477}
+.hero{background:linear-gradient(110deg,#17372b,#294d3b);color:white;text-align:center;padding:100px 20px}
+.hero h1{font-size:clamp(34px,6vw,55px);margin:0 0 18px}
+.hero p{font-size:18px;line-height:1.7;max-width:650px;margin:0 auto 28px}
+.btn{display:inline-block;background:#d5b36b;color:#17372b;padding:15px 25px;border-radius:5px;text-decoration:none;font-weight:bold;margin:6px}
+.btn.secondary{background:transparent;border:1px solid #e2c477;color:#fff}
+section{padding:65px 7%;text-align:center}
+h2{font-size:32px;color:#17372b;margin-top:0}
+.intro{max-width:760px;margin:auto;line-height:1.8;color:#58645c}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:35px}
+.service{background:#fff;padding:28px 22px;border-radius:10px;box-shadow:0 4px 18px #0000000c}
+.service .symbol{font-size:38px}
+.service h3{color:#17372b}
+.service p{line-height:1.7;color:#667168}
+.track{background:#17372b;color:white}
+.track h2{color:#e2c477}
+.track p{line-height:1.7}
+.about{background:#f0eee5}
+.contact{background:#fff}
+footer{background:#10271e;color:#ddd;text-align:center;padding:25px;font-size:13px}
+@media(max-width:600px){
+header{justify-content:center}
+nav{justify-content:center}
+.hero{padding:75px 18px}
+section{padding:50px 20px}
+}
 </style>
 </head>
 <body>
+
 <header>
-<h1>VELORA TRANSPORT</h1>
-<p>Safe, Reliable Animal Transportation</p>
-</header>
+<div class="logo">VELORA TRANSPORT</div>
 <nav>
 <a href="#home">Home</a>
-<a href="#about">About</a>
+<a href="#about">About Us</a>
 <a href="#services">Services</a>
+<a href="tracking.html">Track Delivery</a>
 <a href="#contact">Contact</a>
 </nav>
-<div class="hero" id="home">
-<h1>Your Animals Deserve Safe Travel</h1>
-<p>Professional animal transportation and delivery services you can trust.</p>
-<a class="btn" href="#contact">Contact Us</a>
-</div>
-<section id="about">
+</header>
+
+<section class="hero" id="home">
+<h1>Every Pet Deserves a Safe Journey</h1>
+<p>Reliable and caring transportation coordination for puppies, dogs and horses. We help make every journey comfortable and stress-free.</p>
+<a class="btn" href="#services">Explore Our Services</a>
+<a class="btn secondary" href="tracking.html">Track Your Delivery</a>
+</section>
+
+<section id="about" class="about">
 <h2>About Velora Transport</h2>
-<p>We are dedicated to providing dependable animal transportation and delivery services with care, safety and attention throughout every journey.</p>
+<p class="intro">
+At Velora Transport, we understand that pets are family. Our goal is to make animal transportation easier through careful coordination, communication and attention to each animal's comfort and well-being.
+We are committed to keeping customers informed throughout the transportation process.
+</p>
 </section>
-<section class="services" id="services">
-<h2>Our Services</h2>
-<div class="card">
-<h3>Pet Transportation</h3>
-<p>Safe and comfortable transportation for your pets.</p>
+
+<section id="services">
+<h2>Our Transportation Services</h2>
+<p class="intro">Transportation coordination for the animals who matter most.</p>
+<div class="services">
+<div class="service">
+<div class="symbol">🐶</div>
+<h3>Puppy Transportation</h3>
+<p>Careful transportation coordination for puppies, with attention to their comfort and needs.</p>
 </div>
-<div class="card">
+<div class="service">
+<div class="symbol">🐕</div>
+<h3>Dog Transportation</h3>
+<p>Transportation arrangements for dogs, with clear communication throughout the journey.</p>
+</div>
+<div class="service">
+<div class="symbol">🐎</div>
 <h3>Horse Transportation</h3>
-<p>Reliable transportation for horses with careful handling.</p>
+<p>Transportation coordination for horses with attention to safe handling and travel arrangements.</p>
 </div>
-<div class="card">
-<h3>Animal Delivery</h3>
-<p>Convenient animal delivery services to your destination.</p>
 </div>
 </section>
-<section id="contact">
+
+<section class="track">
+<h2>Track Your Delivery</h2>
+<p>Have a tracking number? Visit our tracking page to submit it and request an update on your delivery.</p>
+<a class="btn" href="tracking.html">TRACK DELIVERY</a>
+</section>
+
+<section id="contact" class="contact">
 <h2>Contact Velora Transport</h2>
-<p>Contact us to discuss your animal transportation needs.</p>
-<a class="btn" href="mailto:contact@veloratransport.com">Email Us</a>
+<p class="intro">Have questions about pet transportation? Get in touch with us to discuss your needs and travel arrangements.</p>
+<a class="btn" href="tracking.html">Track a Delivery</a>
 </section>
+
 <footer>
 <p>© 2026 Velora Transport. All Rights Reserved.</p>
+<p>Pet Transportation | Puppy Delivery | Horse Transportation</p>
 </footer>
+
 </body>
 </html>
+
