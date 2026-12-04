@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Track Your Delivery | Velora Transport</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f8f6ef;color:#18372c}
+header{background:#18372c;color:#d8b96c;text-align:center;padding:28px 15px}
+header h1{margin:0;font-size:27px;letter-spacing:3px}
+header p{color:#fff;margin-bottom:0}
+main{max-width:600px;margin:55px auto;padding:20px}
+.card{background:white;padding:30px 22px;border-radius:12px;box-shadow:0 5px 25px #00000012;text-align:center}
+h2{color:#18372c}
+input{width:100%;padding:16px;border:1px solid #ccc;border-radius:6px;font-size:16px;margin:15px 0}
+button{width:100%;padding:16px;background:#b89548;color:white;border:0;border-radius:6px;font-size:16px;font-weight:bold}
+#message{margin-top:20px;line-height:1.6}
+footer{text-align:center;padding:25px;color:#777;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>VELORA TRANSPORT</h1>
+<p>Safe Journeys. Happy Arrivals.</p>
+</header>
+<main>
+<div class="card">
+<h2>Track Your Delivery</h2>
+<p>Enter your tracking number to check your animal's delivery information.</p>
+<form id="trackForm">
+<input id="trackingNumber" type="text" placeholder="Enter tracking number" required>
+<button type="submit">TRACK DELIVERY</button>
+</form>
+<div id="message"></div>
+</div>
+</main>
+<footer>© 2026 Velora Transport. All rights reserved.</footer>
+<script>
+document.getElementById("trackForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").textContent =
+"Your tracking request has been received. Please contact Velora Transport to confirm your delivery status.";
+});
+</script>
+</body>
+</html>
