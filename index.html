@@ -4,31 +4,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Velora Transport | Animal Transportation</title>
-<meta name="description" content="Animal transportation coordination for dogs, puppies and horses.">
+<title>VELORA TRANSPORT | Animal Transportation</title>
+<meta name="description" content="Velora Transport - Puppy transportation and cargo transportation services.">
+
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Arial,sans-serif;color:#26372e;background:#faf9f5}
-header{background:#17372b;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
-.logo{font-size:23px;font-weight:bold;letter-spacing:2px;color:#dfbf78}
-nav{display:flex;gap:16px;flex-wrap:wrap}
+header{background:#10271e;color:white;padding:22px 5%;text-align:center}
+.logo{font-size:clamp(30px,6vw,48px);font-weight:900;letter-spacing:3px;color:#dfbf78;margin-bottom:18px}
+nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
 nav a{color:white;text-decoration:none;font-size:14px}
 nav a:hover{color:#dfbf78}
-.hero{min-height:520px;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 20px;color:white;background:linear-gradient(#10271ebd,#10271ebd),url('IMG_6939.jpeg') center/cover no-repeat}
-.hero-content{max-width:750px}
+.hero{min-height:530px;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 20px;color:white;background:linear-gradient(#10271ebd,#10271ebd),url('IMG_6939.jpeg') center/cover no-repeat}
+.hero-content{max-width:780px}
 .hero h1{font-size:clamp(36px,6vw,58px);margin:0 0 20px}
-.hero p{font-size:18px;line-height:1.7}
+.hero p{font-size:19px;line-height:1.7}
 .btn{display:inline-block;background:#dfbf78;color:#17372b;padding:15px 25px;border-radius:5px;text-decoration:none;font-weight:bold;margin:8px 5px}
 section{padding:65px 7%;text-align:center}
 h2{font-size:32px;color:#17372b}
 .intro{max-width:760px;margin:0 auto;line-height:1.8;color:#58645c}
 .about{background:#f0eee5}
-.services,.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:35px}
-.service,.photo-card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 4px 18px #00000012}
-.service{padding:28px 20px}
-.service .symbol{font-size:40px}
+.services,.gallery,.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:35px}
+.service,.review,.photo-card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 4px 18px #00000012}
+.service{padding:30px 20px}
+.service .symbol{font-size:42px}
 .service p{line-height:1.7;color:#667168}
+.review{padding:25px;text-align:left}
+.stars{color:#c49a38;font-size:23px;letter-spacing:3px}
+.review p{line-height:1.8;color:#58645c}
+.review h3{color:#17372b;margin-bottom:8px}
 .photo-card img{width:100%;height:230px;object-fit:cover;display:block}
 .photo-card h3{color:#17372b;padding:0 12px}
 .support{background:#17372b;color:white;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));align-items:center;gap:30px;text-align:left}
@@ -38,13 +43,13 @@ h2{font-size:32px;color:#17372b}
 .track{background:#f0eee5}
 footer{background:#10271e;color:#ddd;text-align:center;padding:28px 15px;line-height:1.8}
 @media(max-width:600px){
-header{justify-content:center}
-nav{justify-content:center}
+nav{gap:12px}
 .hero{min-height:450px}
 section{padding:48px 20px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -53,6 +58,7 @@ section{padding:48px 20px}
 <a href="#home">Home</a>
 <a href="#about">About</a>
 <a href="#services">Services</a>
+<a href="#reviews">Reviews</a>
 <a href="#gallery">Gallery</a>
 <a href="tracking.html">Track Delivery</a>
 <a href="#contact">Contact</a>
@@ -61,8 +67,8 @@ section{padding:48px 20px}
 
 <section class="hero" id="home">
 <div class="hero-content">
-<h1>Every Pet Deserves a Safe Journey</h1>
-<p>Professional animal transportation coordination for puppies, dogs and horses. Every journey deserves care, attention and communication.</p>
+<h1>Every Journey Deserves Care</h1>
+<p>Professional transportation coordination for puppies and cargo, with attention to communication and reliable service.</p>
 <a class="btn" href="#services">Explore Our Services</a>
 <a class="btn" href="tracking.html">Track Your Delivery</a>
 </div>
@@ -70,12 +76,14 @@ section{padding:48px 20px}
 
 <section class="about" id="about">
 <h2>Welcome to Velora Transport</h2>
-<p class="intro">We help coordinate animal transportation with a focus on care, communication and comfortable travel arrangements. From puppies and family dogs to horses, we understand that every animal matters.</p>
+<p class="intro">
+At Velora Transport, we are committed to providing organized transportation services with care, communication and attention to every journey.
+</p>
 </section>
 
 <section id="services">
-<h2>Our Transportation Services</h2>
-<p class="intro">Transportation coordination for the animals who matter most.</p>
+<h2>Our Services</h2>
+<p class="intro">Discover our transportation services.</p>
 <div class="services">
 <div class="service">
 <div class="symbol">🐶</div>
@@ -83,36 +91,68 @@ section{padding:48px 20px}
 <p>Transportation arrangements for puppies, with attention to their comfort and travel needs.</p>
 </div>
 <div class="service">
-<div class="symbol">🐕</div>
-<h3>Dog Transportation</h3>
-<p>Careful travel coordination for dogs, with communication throughout the journey.</p>
+<div class="symbol">🚚</div>
+<h3>Cargo Transportation</h3>
+<p>Transportation coordination for cargo with organized arrangements and customer communication.</p>
 </div>
-<div class="service">
-<div class="symbol">🐎</div>
-<h3>Horse Transportation</h3>
-<p>Transportation coordination for horses with attention to handling and travel arrangements.</p>
 </div>
+</section>
+
+<section id="reviews" class="about">
+<h2>What Our Customers Say</h2>
+<p class="intro">We appreciate our customers taking the time to share their experiences.</p>
+
+<div class="reviews">
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<h3>Larissa</h3>
+<p>“I recommend this transport service. Very reliable and honest.”</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<h3>Edith</h3>
+<p>“Even though it took me 2 days to get everything sorted, I'm glad I finally received my puppy.”</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<h3>Rebecca</h3>
+<p>“Thank you so much for the delivery.”</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<h3>Stacy</h3>
+<p>“Very fast. Got my puppy within 2 hours.”</p>
+</div>
+
 </div>
 </section>
 
 <section id="gallery">
 <h2>Our Transportation Gallery</h2>
-<p class="intro">A look at animal travel and transportation arrangements.</p>
+<p class="intro">Explore our animal transportation and travel photographs.</p>
+
 <div class="gallery">
 <div class="photo-card">
 <img src="IMG_6936.jpeg" alt="Animal transportation">
-<h3>Animal Travel</h3>
+<h3>Animal Transportation</h3>
 </div>
+
 <div class="photo-card">
-<img src="IMG_6937.jpeg" alt="Pet travel by aircraft">
-<h3>Pet Air Travel</h3>
+<img src="IMG_6937.jpeg" alt="Pet travel">
+<h3>Pet Travel</h3>
 </div>
+
 <div class="photo-card">
-<img src="IMG_6938.jpeg" alt="Pet handling and transport">
+<img src="IMG_6938.jpeg" alt="Pet handling">
 <h3>Pet Handling</h3>
 </div>
+
 <div class="photo-card">
-<img src="IMG_6939.jpeg" alt="Animal transport preparation">
+<img src="IMG_6939.jpeg" alt="Transportation preparation">
 <h3>Travel Preparation</h3>
 </div>
 </div>
@@ -121,8 +161,7 @@ section{padding:48px 20px}
 <section class="support" id="contact">
 <div>
 <h2>Customer Support</h2>
-<p>Have a question about transportation or a delivery update? Our customer support team is here to help with inquiries and travel information.</p>
-<p><strong>Need assistance?</strong> Contact our team for support.</p>
+<p>Have questions about transportation or need assistance with a delivery update? Our customer support team is here to help with inquiries and travel information.</p>
 <a class="btn" href="tracking.html">Track Your Delivery</a>
 </div>
 <img src="IMG_6940.jpeg" alt="Customer support representative">
@@ -130,13 +169,13 @@ section{padding:48px 20px}
 
 <section class="track">
 <h2>Track Your Delivery</h2>
-<p class="intro">Use your assigned tracking number to request an update on your animal's transportation.</p>
+<p class="intro">Use your assigned tracking number to request an update on your delivery.</p>
 <a class="btn" href="tracking.html">TRACK DELIVERY</a>
 </section>
 
 <footer>
 <strong>VELORA TRANSPORT</strong>
-<p>Animal Transportation | Puppy Delivery | Horse Transportation</p>
+<p>Puppy Transportation | Cargo Transportation</p>
 <p>© 2026 Velora Transport. All Rights Reserved.</p>
 </footer>
 
